@@ -94,7 +94,7 @@ print("----------------------------------------------------------")
 
 import random
 
-number = random.randint(1,36)
+number = random.randint(1,37)
 print(number)
 
 guess = random.choice(students)
