@@ -22,6 +22,6 @@ for name,marks in students.items():
     total += marks
 
 average = total / len(students)
-print("Class Average :" , average)
+print("Average of the class :" , average)
 
 
