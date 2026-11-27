@@ -1,91 +1,77 @@
-# =========================== To-Do List Manager ===========================
-
 tasks = []
 
-def show_tasks():
-    if len(tasks) == 0:
-        print("No tasks yet")
-        return False
-
-    print("\n=========== My To-Do List ===========")
-    for i in range(len(tasks)):
-        if tasks[i]["done"]:
-            status = "x"
-        else:
-            status = " "
-        print(f"{i + 1}. [{status}] {tasks[i]['title']}")
-    print("=====================================")
-    return True
-
-
-# Main Program Loop
 while True:
-    print("\n--------- TO-DO LIST MANAGER ---------")
     print("1. Add task")
-    print("2. View tasks")
-    print("3. Mark done")
-    print("4. Delete task")
+    print("2. View tasks")  
+    print("3. Mark done")  
+    print("4. Delete task")  
     print("5. Exit")
 
-    choice = input("Choose: ").strip()
+    choice = input("Choose: ")
 
-    # 1. CREATE - Add a new task
+    # 1. Add task
     if choice == "1":
-        title = input("Task: ").strip()
+        title = input("Task: ")
         if title == "":
             print("Task can't be empty")
         else:
             tasks.append({"title": title, "done": False})
             print("Task added!")
 
-    # 2. READ - View all tasks
+    # 2. View tasks
     elif choice == "2":
-        show_tasks()
+        if len(tasks) == 0:
+            print("No tasks yet")
+        else:
+            for i in range(len(tasks)):
+                mark = "x" if tasks[i]["done"] else " "
+                print(f"{i + 1}. [{mark}] {tasks[i]['title']}")
 
-    # 3. UPDATE - Mark a task as done
+    # 3. Mark done
     elif choice == "3":
-        if show_tasks():
-            num_input = input("Task number: ").strip()
-            if num_input.isdigit():
-                number = int(num_input)
-                if 1 <= number <= len(tasks):
-                    index = number - 1
-                    tasks[index]["done"] = True
-                    print(f"Marked as done: {tasks[index]['title']}")
-                else:
-                    print("Invalid task number")
+        if len(tasks) == 0:
+            print("No tasks yet")
+        else:
+            for i in range(len(tasks)):
+                mark = "x" if tasks[i]["done"] else " "
+                print(f"{i + 1}. [{mark}] {tasks[i]['title']}")
+
+            num = int(input("Task number: "))
+            if 1 <= num <= len(tasks):
+                tasks[num - 1]["done"] = True
+                print(f"Marked as done: {tasks[num - 1]['title']}")
             else:
                 print("Invalid task number")
 
-    # 4. DELETE - Remove a task
+    # 4. Delete task
     elif choice == "4":
-        if show_tasks():
-            num_input = input("Task number: ").strip()
-            if num_input.isdigit():
-                number = int(num_input)
-                if 1 <= number <= len(tasks):
-                    index = number - 1
-                    removed_task = tasks.pop(index)
-                    print(f"Deleted: {removed_task['title']}")
-                else:
-                    print("Invalid task number")
+        if len(tasks) == 0:
+            print("No tasks yet")
+        else:
+            for i in range(len(tasks)):
+                mark = "x" if tasks[i]["done"] else " "
+                print(f"{i + 1}. [{mark}] {tasks[i]['title']}")
+
+            num = int(input("Task number: "))
+            if 1 <= num <= len(tasks):
+                removed = tasks.pop(num - 1)
+                print(f"Deleted: {removed['title']}")
             else:
                 print("Invalid task number")
 
-    # 5. EXIT - Count done & pending, print summary and break
+    # 5. Exit
     elif choice == "5":
-        done_count = 0
-        pending_count = 0
-
-        for task in tasks:
-            if task["done"]:
-                done_count += 1
+        done = 0
+        pending = 0
+        for t in tasks:
+            if t["done"]:
+                done += 1
             else:
-                pending_count += 1
+                pending += 1
 
-        print(f"Done: {done_count}  Pending: {pending_count}")
+        print(f"Done: {done}  Pending: {pending}")
         print("Goodbye!")
         break
 
     else:
-        print("Invalid choice! Please enter 1 to 5.")
+        print("Invalid choice! Please enter 1 to 5")
