@@ -1,0 +1,293 @@
+<!-- File: html-blog-home.html - the home page of Mohsin's Tech Blog -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohsin's Tech Blog - AI and Quantum Computing</title>
+
+  <!-- Internal CSS: one style tag in the head styles the whole page -->
+  <style>
+    body {
+      font-family: Verdana, Arial, sans-serif;
+      background-color: #f0f7f7;
+      color: #334155;
+      line-height: 1.7;
+      margin: 0;
+      padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+    }
+
+    /* Header: navy background with white text */
+    header {
+      background-color: #172b4d;
+      color: white;
+      text-align: center;
+      padding: 36px 20px 28px;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 34px;
+    }
+
+    header p {
+      margin: 0;
+      color: #99f6e4;
+    }
+
+    /* Navigation bar: teal background, links in a row */
+    nav {
+      background-color: #14b8a6;
+      text-align: center;
+      padding: 6px 10px;
+    }
+
+    nav a {
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+      padding: 10px 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Main content: centred column, never wider than 900px */
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 20px 10px;
+    }
+
+    h2 {
+      color: #172b4d;
+      border-bottom: 3px solid #14b8a6;
+      padding-bottom: 6px;
+    }
+
+    /* Blog post preview cards: white boxes with padding and margin */
+    .card {
+      background-color: white;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+
+    .card h3 {
+      color: #0f766e;
+      margin-top: 0;
+      margin-bottom: 4px;
+      font-size: 22px;
+    }
+
+    .date {
+      color: #64748b;
+      margin-top: 0;
+    }
+
+    .card a {
+      color: #0f766e;
+      font-weight: bold;
+    }
+
+    /* Table: borders with border-collapse, like the lecture */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      margin: 16px 0 24px;
+    }
+
+    caption {
+      font-weight: bold;
+      color: #172b4d;
+      padding: 10px;
+    }
+
+    th, td {
+      border: 1px solid #94a3b8;
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: #172b4d;
+      color: white;
+    }
+
+    /* Footer: navy again, to match the header */
+    footer {
+      background-color: #172b4d;
+      color: white;
+      text-align: center;
+      padding: 24px 20px;
+      margin-top: 30px;
+    }
+
+    footer a {
+      color: #99f6e4;
+    }
+
+    .top-link {
+      text-align: center;
+      margin: 24px 0 6px;
+    }
+
+    .top-link a {
+      color: #0f766e;
+      font-weight: bold;
+      display: inline-block;
+      padding: 8px 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header: the blog title. id="top" is the bookmark target -->
+  <header id="top">
+    <h1>Mohsin's Tech Blog</h1>
+    <p>Artificial Intelligence and Quantum Computing, explained simply</p>
+  </header>
+
+  <!-- Navigation: relative links to the four blog files -->
+  <nav>
+    <a href="html-blog-home.html">Home</a>
+    <a href="artificial-intelligence-blog.html">Artificial Intelligence</a>
+    <a href="quantum-computing-blog.html">Quantum Computing</a>
+    <a href="ai-and-quantum-blog.html">AI Meets Quantum</a>
+  </nav>
+
+  <main>
+
+    <!-- Welcome / about section, with text formatting tags -->
+    <section>
+      <h2>Welcome to My Blog</h2>
+      <p>
+        Assalam o alaikum! I am <b>Muhammad Mohsin Nehan</b>, a
+        <strong>Software Engineering student</strong> from
+        <i>Bahawalpur, Pakistan</i>. On this blog I write about the two
+        technologies that <em>excite me the most</em>:
+        <mark>Artificial Intelligence</mark> and
+        <mark>Quantum Computing</mark>.
+      </p>
+      <p>
+        <abbr title="Artificial Intelligence">AI</abbr> is already changing
+        how we study, work and build software, while quantum computers may
+        one day solve problems that today's computers simply cannot. I am
+        learning both topics step by step, and here I share what I learn in
+        <strong>simple words</strong> - no heavy jargon, just clear ideas
+        with everyday examples.
+      </p>
+    </section>
+
+    <!-- Blog post previews: one card for each post -->
+    <section>
+      <h2>Latest Blog Posts</h2>
+
+      <!-- Post 1 preview -->
+      <section class="card">
+        <h3>Artificial Intelligence: Machines That Learn</h3>
+        <p class="date"><small>Posted on 11 December 2026</small></p>
+        <p>
+          How does a phone unlock with your face, and how does YouTube know
+          which video you will like next? The answer is Artificial
+          Intelligence - software that learns from examples instead of
+          following fixed rules. In this post we look at what AI really is,
+          the difference between narrow and general AI, and where you
+          already meet it every day.
+        </p>
+        <p><a href="artificial-intelligence-blog.html">Read the full post</a></p>
+      </section>
+
+      <!-- Post 2 preview -->
+      <section class="card">
+        <h3>Quantum Computing: The Next Revolution</h3>
+        <p class="date"><small>Posted on 11 December 2026</small></p>
+        <p>
+          A normal computer thinks in bits that are either 0 or 1. A quantum
+          computer uses qubits, which can be a blend of both at the same
+          time. That one strange idea could make some calculations millions
+          of times faster. This post explains qubits, superposition and
+          entanglement in plain language - and what quantum computers
+          cannot do.
+        </p>
+        <p><a href="quantum-computing-blog.html">Read the full post</a></p>
+      </section>
+
+      <!-- Post 3 preview -->
+      <section class="card">
+        <h3>When AI Meets Quantum Computing</h3>
+        <p class="date"><small>Posted on 11 December 2026</small></p>
+        <p>
+          What happens when the two biggest ideas in computing work
+          together? Quantum computers could train AI models far faster and
+          search huge amounts of data in new ways, while AI could help
+          control fragile quantum machines. This post explores where the
+          combination is promising, where it is still hype, and why
+          students should start learning both today.
+        </p>
+        <p><a href="ai-and-quantum-blog.html">Read the full post</a></p>
+      </section>
+    </section>
+
+    <!-- Table: the three topics at a glance -->
+    <section>
+      <h2>The Three Topics at a Glance</h2>
+      <table>
+        <caption>Blog Topics, What They Are, and Their Difficulty</caption>
+        <tr>
+          <th>Topic</th>
+          <th>What It Is</th>
+          <th>Difficulty</th>
+        </tr>
+        <tr>
+          <td>Artificial Intelligence</td>
+          <td>Software that learns patterns from data and makes decisions, like a student learning from practice questions.</td>
+          <td>Beginner friendly</td>
+        </tr>
+        <tr>
+          <td>Quantum Computing</td>
+          <td>Computers built on the strange rules of quantum physics, using qubits instead of ordinary bits.</td>
+          <td>Intermediate</td>
+        </tr>
+        <tr>
+          <td>AI Meets Quantum</td>
+          <td>Using quantum computers to make AI faster and smarter, and using AI to help run quantum machines.</td>
+          <td>Advanced</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Unordered list: what readers will learn -->
+    <section>
+      <h2>What You Will Learn Here</h2>
+      <ul>
+        <li>What Artificial Intelligence is, and how machine learning works</li>
+        <li>How qubits differ from the bits in your laptop and phone</li>
+        <li>Real examples of AI in daily life, from maps to chatbots</li>
+        <li>Where quantum computing is useful - and where it is not</li>
+        <li>How AI and quantum computing can strengthen each other</li>
+      </ul>
+    </section>
+
+    <!-- Bookmark link: jumps back to id="top" -->
+    <p class="top-link"><a href="#top">Back to top</a></p>
+
+  </main>
+
+  <!-- Footer: address tag and an email (mailto) link -->
+  <footer>
+    <p><strong>Mohsin's Tech Blog</strong> - written by Muhammad Mohsin Nehan</p>
+    <address>
+      Bahawalpur, Punjab, Pakistan<br>
+      Email: <a href="mailto:nehanmohsin890@gmail.com">nehanmohsin890@gmail.com</a>
+    </address>
+    <p><small>Built with plain HTML - headings, paragraphs, links, lists and a table.</small></p>
+  </footer>
+
+</body>
+</html>
