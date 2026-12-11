@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <!-- Page title: this text shows on the browser tab -->
+  <title>Artificial Intelligence: Machines That Learn</title>
+
+  <!-- Internal CSS: one style tag in the head styles the whole page -->
+  <style>
+    body {
+      font-family: Arial, Verdana, sans-serif;
+      background-color: #f4f7f9;
+      color: #1f2a36;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* Main heading of the page */
+    h1 {
+      background-color: #102a4c;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 36px 20px 8px 20px;
+      font-size: 36px;
+      line-height: 1.25;
+    }
+
+    /* Section headings */
+    h2 {
+      color: #102a4c;
+      max-width: 800px;
+      margin: 36px auto 10px auto;
+      padding: 0 20px;
+      font-size: 26px;
+    }
+
+    /* Normal paragraphs */
+    p {
+      max-width: 800px;
+      margin: 12px auto;
+      padding: 0 20px;
+      font-size: 17px;
+    }
+
+    /* Lists: ul has bullets, ol has numbers */
+    ul, ol {
+      max-width: 760px;
+      margin: 12px auto;
+      padding: 0 20px 0 60px;
+      font-size: 17px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* Links */
+    a {
+      color: #0b7a6e;
+    }
+
+    /* Highlighted text */
+    mark {
+      background-color: #c9f0e8;
+      padding: 0 4px;
+    }
+
+    /* Long quotation from another source */
+    blockquote {
+      max-width: 720px;
+      margin: 20px auto;
+      padding: 16px 24px;
+      background-color: #e6f4f1;
+      border-left: 5px solid #14b8a6;
+      font-size: 19px;
+      font-style: italic;
+    }
+
+    /* Table with neat borders */
+    table {
+      width: 90%;
+      max-width: 800px;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: white;
+      font-size: 16px;
+    }
+
+    caption {
+      font-weight: bold;
+      color: #102a4c;
+      padding: 10px;
+      font-size: 18px;
+    }
+
+    th {
+      background-color: #102a4c;
+      color: white;
+      text-align: left;
+    }
+
+    th, td {
+      border: 1px solid #b8c6d1;
+      padding: 12px;
+    }
+
+    /* Horizontal line between sections */
+    hr {
+      max-width: 800px;
+      margin: 32px auto 0 auto;
+      border: 1px solid #d4e2ea;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header: main title, author name and date -->
+  <!-- The id="top" is used by the Back to top link at the bottom -->
+  <h1 id="top">Artificial Intelligence: Machines That Learn</h1>
+  <p style="background-color: #102a4c; color: #c9f0e8; text-align: center; max-width: none; margin: 0; padding: 0 20px 30px 20px;">
+    By <strong>Muhammad Mohsin Nehan</strong> &nbsp;|&nbsp; 11 December 2026
+  </p>
+
+  <!-- Navigation bar: links to the other blog pages in the same folder -->
+  <p style="background-color: #0b7a6e; text-align: center; max-width: none; margin: 0; padding: 8px 10px; font-size: 16px;">
+    <a href="html-blog-home.html" style="color: white; text-decoration: none; padding: 10px 8px; display: inline-block;">Home</a>
+    <a href="artificial-intelligence-blog.html" style="color: white; text-decoration: none; padding: 10px 8px; display: inline-block;"><strong>Artificial Intelligence</strong></a>
+    <a href="quantum-computing-blog.html" style="color: white; text-decoration: none; padding: 10px 8px; display: inline-block;">Quantum Computing</a>
+    <a href="ai-and-quantum-blog.html" style="color: white; text-decoration: none; padding: 10px 8px; display: inline-block;">AI and Quantum</a>
+  </p>
+
+  <!-- Introduction -->
+  <p>
+    A few years ago, a computer could only do exactly what a programmer told it to do,
+    step by step. Today, computers can recognise faces in photos, answer questions in
+    simple words, and even write essays. This change happened because of
+    <strong>Artificial Intelligence</strong>. In this blog post, we will learn what AI is,
+    how it learns, and where we use it in daily life.
+  </p>
+
+  <!-- Section 1: What is AI? -->
+  <h2>What is AI?</h2>
+  <p>
+    <abbr title="Artificial Intelligence">AI</abbr> means making computers do tasks that
+    normally need human intelligence, such as understanding language, recognising images,
+    and making decisions. A normal program follows fixed rules written by a programmer.
+    An AI program is different: it <em>learns from examples</em> and then uses that
+    learning to handle new situations.
+  </p>
+  <p>
+    The most common way to build AI today is
+    <abbr title="Machine Learning">ML</abbr>. In ML, we give the computer a large amount
+    of data, and the computer finds patterns in that data by itself. For example, if we
+    show it thousands of photos of cats and dogs with labels, it slowly learns the
+    difference between a cat and a dog. Later, it can look at a new photo and guess
+    the correct answer.
+  </p>
+  <p>
+    Many years ago, the famous computer scientist Alan Turing asked a simple question:
+    <q>Can machines think?</q> Today, AI is our attempt to answer that question.
+  </p>
+
+  <hr>
+
+  <!-- Section 2: Types of AI (unordered list) -->
+  <h2>Types of AI</h2>
+  <p>AI is usually divided into three types:</p>
+  <ul>
+    <li>
+      <strong>Narrow AI:</strong> AI that does one specific task very well, such as
+      translating a sentence or recommending a video. All the AI we use today is narrow AI.
+    </li>
+    <li>
+      <strong>General AI:</strong> AI that could learn and do many different tasks like a
+      human. This does not exist yet; scientists are still researching it.
+    </li>
+    <li>
+      <strong>Super AI:</strong> A future idea where AI becomes smarter than humans in
+      every field. This is only a theory, not a real thing today.
+    </li>
+  </ul>
+  <p>
+    So when you use a chatbot or a photo filter, remember: it is <mark>narrow AI</mark>,
+    trained for one job, not a thinking mind like ours.
+  </p>
+
+  <hr>
+
+  <!-- Section 3: How machine learning works (ordered list) -->
+  <h2>How Machine Learning Works</h2>
+  <p>Machine learning follows a few clear steps:</p>
+  <ol>
+    <li><strong>Collect data:</strong> Gather examples, such as photos, text, or numbers.</li>
+    <li><strong>Clean the data:</strong> Remove wrong, duplicate, or incomplete examples.</li>
+    <li><strong>Train the model:</strong> Show the examples to the computer again and again so it finds patterns.</li>
+    <li><strong>Test the model:</strong> Check it with new examples it has never seen before.</li>
+    <li><strong>Use and improve:</strong> Put the model in a real app, and keep improving it with more data.</li>
+  </ol>
+  <p>
+    The important point is this: <em>the quality of the data decides the quality of the AI</em>.
+    If the examples are wrong or unfair, the answers will also be wrong or unfair.
+  </p>
+
+  <hr>
+
+  <!-- Section 4: AI in daily life (unordered list) -->
+  <h2>AI in Daily Life</h2>
+  <p>You probably use AI many times every day without noticing it:</p>
+  <ul>
+    <li><strong>Phone unlocking:</strong> Face recognition opens your phone.</li>
+    <li><strong>Maps and travel:</strong> Apps predict traffic and suggest the fastest route.</li>
+    <li><strong>Social media:</strong> AI decides which posts and videos you see first.</li>
+    <li><strong>Online shopping:</strong> Websites recommend products based on your past choices.</li>
+    <li><strong>Email:</strong> Spam filters quietly move junk mail away from your inbox.</li>
+    <li><strong>Study help:</strong> Chatbots explain topics, check grammar, and summarise long text.</li>
+  </ul>
+
+  <hr>
+
+  <!-- Section 5: Famous AI tools (table) -->
+  <h2>Famous AI Tools</h2>
+  <p>Here are some well-known AI tools and what they do:</p>
+
+  <table>
+    <caption>Famous AI Tools and Their Uses</caption>
+    <tr>
+      <th>Tool</th>
+      <th>What It Does</th>
+    </tr>
+    <tr>
+      <td><strong>ChatGPT</strong></td>
+      <td>Answers questions, writes text, and helps with coding</td>
+    </tr>
+    <tr>
+      <td><strong>Google Gemini</strong></td>
+      <td>Searches, summarises, and helps with writing and study</td>
+    </tr>
+    <tr>
+      <td><strong>Microsoft Copilot</strong></td>
+      <td>Helps inside Word, Excel, and other Microsoft apps</td>
+    </tr>
+    <tr>
+      <td><strong>Midjourney</strong></td>
+      <td>Creates images from a written description</td>
+    </tr>
+    <tr>
+      <td><strong>Grammarly</strong></td>
+      <td>Checks spelling and grammar and improves sentences</td>
+    </tr>
+  </table>
+
+  <p>
+    <small>Note: AI tools can make mistakes. Always check important answers yourself,
+    especially for studies, health, and money.</small>
+  </p>
+
+  <hr>
+
+  <!-- Section 6: A famous quote about AI -->
+  <h2>A Famous Quote About AI</h2>
+  <p>Andrew Ng, a well-known AI scientist and teacher, compared AI with electricity:</p>
+
+  <!-- blockquote is for a long quote; cite gives the source -->
+  <blockquote>
+    AI is the new electricity.
+    <br>
+    <cite>— Andrew Ng</cite>
+  </blockquote>
+
+  <p>
+    He means that just as electricity changed every industry a hundred years ago,
+    AI is now changing education, health, business, farming, and almost every other field.
+    For students, this is good news: learning how AI works is a skill that will stay
+    useful for a long time.
+  </p>
+
+  <!-- Conclusion -->
+  <h2>Conclusion</h2>
+  <p>
+    Artificial Intelligence is not magic. It is <strong>data, mathematics, and a lot of
+    practice</strong> given to a computer. It already helps us every day, and it will
+    become more important in the future. The best way to prepare is simple:
+    <em>understand it, use it wisely, and keep learning</em>.
+  </p>
+
+  <!-- Bookmark link: jumps back to the id="top" heading -->
+  <p style="text-align: center; padding: 20px;">
+    <a href="#top">Back to top</a>
+  </p>
+
+  <!-- Footer: contact information -->
+  <address style="background-color: #102a4c; color: white; text-align: center; padding: 24px 20px; font-style: normal; line-height: 1.7;">
+    Written by Muhammad Mohsin Nehan
+    <br>
+    Email: <a href="mailto:nehanmohsin890@gmail.com" style="color: #c9f0e8;">nehanmohsin890@gmail.com</a>
+    <br>
+    <small>Artificial Intelligence Blog · 11 December 2026</small>
+  </address>
+
+</body>
+</html>
