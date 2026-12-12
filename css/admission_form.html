@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+
+    <style>
+        /* Style for the whole page */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef4fb;
+            margin: 30px;
+        }
+
+        /* Style for the main heading */
+        h1 {
+            color: #1a5276;
+            text-align: center;
+        }
+
+        /* Keep the form in the center and not too wide */
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        /* Make all labels bold */
+        label {
+            font-weight: bold;
+        }
+
+        /* Style for input boxes, dropdown and message box */
+        input, select, textarea {
+            padding: 8px;
+            border: 1px solid #888888;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Give the text boxes, dropdown and message box a nice width */
+        input[type="text"], input[type="email"],
+        input[type="password"], input[type="tel"],
+        select, textarea {
+            width: 300px;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Style for buttons */
+        button {
+            padding: 10px 20px;
+            border: 1px solid #1a5276;
+            border-radius: 4px;
+            background-color: #1a5276;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Change the button color when the mouse is over it */
+        button:hover {
+            background-color: #154360;
+        }
+
+        /*
+            Style for the success message.
+            display: none means the message is hidden at first.
+        */
+        #success {
+            display: none;
+            max-width: 400px;
+            margin: 20px auto 0 auto;
+            padding: 12px;
+            background-color: #28a745;
+            color: white;
+            text-align: center;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        /*
+            This is the trick that shows the message without JavaScript.
+            When the page address ends with #success, the element with
+            id="success" becomes the "target", and this rule shows it.
+        */
+        #success:target {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Main heading of the page -->
+    <h1>Admission Form</h1>
+
+    <!--
+        The form starts here.
+        action="#success" means: when Submit is clicked, the browser
+        goes to the part of this page with id="success" (the green
+        message below), and CSS shows that message.
+        Note: without JavaScript or a backend (server), the form data
+        is not saved anywhere. This only shows the message.
+        The inputs have no name attribute on purpose: with a name, the
+        browser would put the typed values (even the password!) in the
+        page address. You will add name attributes later, when a
+        backend is ready to receive the data.
+    -->
+    <form action="#success">
+
+        <!-- Full Name: a simple text box. "required" means it cannot be empty. -->
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+        <br><br>
+
+        <!-- Email: type="email" checks for a correct email -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" placeholder="Enter your email" required>
+        <br><br>
+
+        <!-- Password: type="password" hides the letters -->
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" placeholder="Enter your password" required>
+        <br><br>
+
+        <!-- Phone Number: type="tel" is for phone numbers -->
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+        <br><br>
+
+        <!-- Gender: radio buttons. name="gender" groups them, so only one can be selected. -->
+        <label>Gender:</label><br>
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <br><br>
+
+        <!-- Select Course: a dropdown list -->
+        <label for="course">Select Course:</label><br>
+        <select id="course">
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>JavaScript</option>
+            <option>Python</option>
+        </select>
+        <br><br>
+
+        <!-- Message: textarea is a big box for long text -->
+        <label for="message">Message:</label><br>
+        <textarea id="message" rows="4" cols="30" placeholder="Write your message"></textarea>
+        <br><br>
+
+        <!-- Submit button sends the form. Reset button clears the form. -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+    <!-- The form ends here -->
+
+    <!--
+        Success message.
+        It is hidden at first. After submitting, the page address ends
+        with #success, so CSS (#success:target) shows this message.
+    -->
+    <p id="success">Your form submitted successfully</p>
+
+</body>
+
+</html>
