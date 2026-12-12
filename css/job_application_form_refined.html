@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8f3f1;
+        }
+        h2 {
+            color: #2e7d6b;
+            text-align: center;
+        }
+        table {
+            background-color: #2e7d6b;
+            color: white;
+            width: 650px;
+            margin: auto;
+            padding: 15px;
+        }
+        td {
+            padding: 8px;
+        }
+        input, select, textarea {
+            padding: 6px;
+            border: none;
+            border-radius: 4px;
+        }
+        .big {
+            width: 95%;
+        }
+        input[type="submit"], input[type="reset"] {
+            background-color: white;
+            color: #2e7d6b;
+            font-weight: bold;
+            padding: 8px 25px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover, input[type="reset"]:hover {
+            background-color: #d9ece8;
+        }
+    </style>
+</head>
+<body>
+
+    <h2><u>JOB APPLICATION FORM</u></h2>
+
+    <form action="#">
+        <table cellpadding="5" cellspacing="0">
+
+            <tr>
+                <td width="35%">FULL NAME :</td>
+                <td><input type="text" class="big" placeholder="Enter your full name" required></td>
+            </tr>
+
+            <tr>
+                <td>EMAIL :</td>
+                <td><input type="email" class="big" placeholder="Enter your email" required></td>
+            </tr>
+
+            <tr>
+                <td>PHONE NUMBER :</td>
+                <td><input type="tel" class="big" placeholder="Enter your phone number" required></td>
+            </tr>
+
+            <tr>
+                <td>DATE OF BIRTH :</td>
+                <td>
+                    Day:
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                        <option>10</option>
+                        <option>11</option>
+                        <option>12</option>
+                        <option>13</option>
+                        <option>14</option>
+                        <option>15</option>
+                        <option>16</option>
+                        <option>17</option>
+                        <option>18</option>
+                        <option>19</option>
+                        <option>20</option>
+                        <option>21</option>
+                        <option>22</option>
+                        <option>23</option>
+                        <option>24</option>
+                        <option>25</option>
+                        <option>26</option>
+                        <option>27</option>
+                        <option>28</option>
+                        <option>29</option>
+                        <option>30</option>
+                        <option>31</option>
+                    </select>
+                    Month:
+                    <select>
+                        <option>January</option>
+                        <option>February</option>
+                        <option>March</option>
+                        <option>April</option>
+                        <option>May</option>
+                        <option>June</option>
+                        <option>July</option>
+                        <option>August</option>
+                        <option>September</option>
+                        <option>October</option>
+                        <option>November</option>
+                        <option>December</option>
+                    </select>
+                    Year:
+                    <select>
+                        <option>1990</option>
+                        <option>1991</option>
+                        <option>1992</option>
+                        <option>1993</option>
+                        <option>1994</option>
+                        <option>1995</option>
+                        <option>1996</option>
+                        <option>1997</option>
+                        <option>1998</option>
+                        <option>1999</option>
+                        <option>2000</option>
+                        <option>2001</option>
+                        <option>2002</option>
+                        <option>2003</option>
+                        <option>2004</option>
+                        <option>2005</option>
+                        <option>2006</option>
+                        <option>2007</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>GENDER :</td>
+                <td>
+                    Male <input type="radio" name="gender" value="male">
+                    Female <input type="radio" name="gender" value="female">
+                </td>
+            </tr>
+
+            <tr>
+                <td>ADDRESS :</td>
+                <td><textarea class="big" rows="4" placeholder="Enter your address"></textarea></td>
+            </tr>
+
+            <tr>
+                <td>CITY :</td>
+                <td><input type="text" class="big" placeholder="Enter your city"></td>
+            </tr>
+
+            <tr>
+                <td>POSITION APPLIED FOR :</td>
+                <td>
+                    <select class="big">
+                        <option>Frontend Developer</option>
+                        <option>Backend Developer</option>
+                        <option>Full Stack Developer</option>
+                        <option>UI/UX Designer</option>
+                        <option>Data Analyst</option>
+                        <option>Intern</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>EXPERIENCE :</td>
+                <td>
+                    <select class="big">
+                        <option>Fresher</option>
+                        <option>1 Year</option>
+                        <option>2 Years</option>
+                        <option>3+ Years</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>SKILLS :</td>
+                <td>
+                    HTML <input type="checkbox" name="skills" value="html">
+                    CSS <input type="checkbox" name="skills" value="css">
+                    JavaScript <input type="checkbox" name="skills" value="javascript">
+                    Python <input type="checkbox" name="skills" value="python">
+                    React <input type="checkbox" name="skills" value="react">
+                </td>
+            </tr>
+
+            <tr>
+                <td>EXPECTED SALARY :</td>
+                <td><input type="text" placeholder="e.g. 50000"> (in PKR)</td>
+            </tr>
+
+            <tr>
+                <td>UPLOAD RESUME :</td>
+                <td><input type = "file"></td>
+            </tr>
+
+            <tr>
+                <td>WHY SHOULD WE HIRE YOU?</td>
+                <td><textarea class="big" rows="4" placeholder="Write about yourself"></textarea></td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" required> I declare that the above information is correct.
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>

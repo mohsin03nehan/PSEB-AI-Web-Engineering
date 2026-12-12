@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Student Registration Form</title>
+
+    <style>
+        /* Style for the whole page */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 20px;
+            padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        }
+
+        /* Main heading: purple, underlined and in the centre */
+        h1 {
+            color: purple;
+            text-align: center;
+            text-decoration: underline;
+            font-size: 28px;
+        }
+
+        /* The purple form box */
+        form {
+            background-color: purple;
+            border: 1px solid black;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 25px 30px;
+            box-sizing: border-box;
+        }
+
+        /* Table used to line up labels and inputs */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+        td {
+            padding: 7px 5px;
+            vertical-align: top;
+        }
+
+        /* Left column: the white labels */
+        .label {
+            color: white;
+            font-size: 14px;
+            width: 170px;
+        }
+
+        /* Small hint text, for example (max 30 characters...) */
+        .hint {
+            color: white;
+            font-size: 13px;
+        }
+
+        /* Text boxes, dropdowns and the address box */
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            padding: 4px;
+            border: 1px solid #555555;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Fixed width for text boxes, smaller on mobile */
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"] {
+            width: 190px;
+        }
+
+        textarea {
+            width: 320px;
+        }
+
+        /* Words next to radio buttons and checkboxes */
+        .choice {
+            color: white;
+            font-size: 14px;
+            display: inline-block;
+            padding: 6px 4px;
+        }
+
+        /* Qualification table inside the form */
+        .qualification th {
+            color: white;
+            font-size: 13px;
+            font-weight: normal;
+            text-align: left;
+            padding: 4px;
+        }
+
+        .qualification td {
+            color: white;
+            font-size: 13px;
+            padding: 3px;
+            overflow-wrap: break-word;
+        }
+
+        /* Inputs inside the qualification table fill their cell */
+        .qualification input {
+            width: 100%;
+        }
+
+        /* Submit and Reset buttons in the centre */
+        .buttons {
+            text-align: center;
+            padding-top: 15px;
+        }
+
+        button {
+            padding: 5px 14px;
+            min-height: 36px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        /* Small screens (mobile phones) */
+        @media (max-width: 600px) {
+            body {
+                margin: 10px;
+            }
+
+            h1 {
+                font-size: 21px;
+            }
+
+            form {
+                padding: 15px 10px;
+            }
+
+            .label {
+                width: 105px;
+                font-size: 12px;
+            }
+
+            .hint,
+            .choice {
+                font-size: 12px;
+            }
+
+            .qualification th,
+            .qualification td {
+                font-size: 11px;
+                padding: 2px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>STUDENT REGISTRATION FORM</h1>
+
+    <!--
+        The form starts here.
+        action="#" means the form does not send data anywhere yet.
+        A backend (server) is needed to save the data.
+    -->
+    <form action="#">
+
+        <!-- A table lines up every label on the left and input on the right -->
+        <table>
+
+            <!-- First Name: maxlength stops typing after 30 characters -->
+            <tr>
+                <td class="label"><label for="first-name">FIRST NAME :</label></td>
+                <td>
+                    <input type="text" id="first-name" name="first-name" maxlength="30">
+                    <span class="hint">(max 30 characters a-z and A-Z)</span>
+                </td>
+            </tr>
+
+            <!-- Last Name -->
+            <tr>
+                <td class="label"><label for="last-name">LAST NAME :</label></td>
+                <td>
+                    <input type="text" id="last-name" name="last-name" maxlength="30">
+                    <span class="hint">(max 30 characters a-z and A-Z)</span>
+                </td>
+            </tr>
+
+            <!-- Date of Birth: three dropdown lists for day, month and year -->
+            <tr>
+                <td class="label">DATE OF BIRTH :</td>
+                <td>
+                    <label class="choice" for="day">Day:</label>
+                    <select id="day" name="day">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                        <option>10</option>
+                        <option>11</option>
+                        <option>12</option>
+                        <option>13</option>
+                        <option>14</option>
+                        <option>15</option>
+                        <option>16</option>
+                        <option>17</option>
+                        <option>18</option>
+                        <option>19</option>
+                        <option>20</option>
+                        <option>21</option>
+                        <option>22</option>
+                        <option>23</option>
+                        <option>24</option>
+                        <option>25</option>
+                        <option>26</option>
+                        <option>27</option>
+                        <option>28</option>
+                        <option>29</option>
+                        <option>30</option>
+                        <option>31</option>
+                    </select>
+
+                    <label class="choice" for="month">Month:</label>
+                    <select id="month" name="month">
+                        <option>January</option>
+                        <option>February</option>
+                        <option>March</option>
+                        <option>April</option>
+                        <option>May</option>
+                        <option>June</option>
+                        <option>July</option>
+                        <option>August</option>
+                        <option>September</option>
+                        <option>October</option>
+                        <option>November</option>
+                        <option>December</option>
+                    </select>
+
+                    <label class="choice" for="year">Year:</label>
+                    <select id="year" name="year">
+                        <option>2000</option>
+                        <option>2001</option>
+                        <option>2002</option>
+                        <option>2003</option>
+                        <option>2004</option>
+                        <option>2005</option>
+                        <option>2006</option>
+                        <option>2007</option>
+                        <option>2008</option>
+                        <option>2009</option>
+                        <option>2010</option>
+                        <option>2011</option>
+                        <option>2012</option>
+                        <option>2013</option>
+                        <option>2014</option>
+                        <option>2015</option>
+                        <option>2016</option>
+                        <option>2017</option>
+                        <option>2018</option>
+                        <option>2019</option>
+                        <option>2020</option>
+                        <option>2021</option>
+                        <option>2022</option>
+                        <option>2023</option>
+                        <option>2024</option>
+                        <option>2025</option>
+                        <option>2026</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Email Id: type="email" checks for a correct email -->
+            <tr>
+                <td class="label"><label for="email">EMAIL ID :</label></td>
+                <td><input type="email" id="email" name="email"></td>
+            </tr>
+
+            <!-- Mobile Number: type="tel" is for phone numbers -->
+            <tr>
+                <td class="label"><label for="mobile">MOBILE NUMBER :</label></td>
+                <td>
+                    <input type="tel" id="mobile" name="mobile" maxlength="10">
+                    <span class="hint">(10 digit number)</span>
+                </td>
+            </tr>
+
+            <!-- Gender: radio buttons. Only one can be selected. -->
+            <tr>
+                <td class="label">GENDER :</td>
+                <td>
+                    <label class="choice"><input type="radio" name="gender" value="male"> Male</label>
+                    <label class="choice"><input type="radio" name="gender" value="female"> Female</label>
+                </td>
+            </tr>
+
+            <!-- Address: textarea is a big box for long text -->
+            <tr>
+                <td class="label"><label for="address">ADDRESS :</label></td>
+                <td><textarea id="address" name="address" rows="4" cols="35"></textarea></td>
+            </tr>
+
+            <!-- City -->
+            <tr>
+                <td class="label"><label for="city">CITY :</label></td>
+                <td>
+                    <input type="text" id="city" name="city" maxlength="30">
+                    <span class="hint">(max 30 characters a-z and A-Z)</span>
+                </td>
+            </tr>
+
+            <!-- Pin Code -->
+            <tr>
+                <td class="label"><label for="pin-code">PIN CODE :</label></td>
+                <td>
+                    <input type="text" id="pin-code" name="pin-code" maxlength="6">
+                    <span class="hint">(6 digit number)</span>
+                </td>
+            </tr>
+
+            <!-- State -->
+            <tr>
+                <td class="label"><label for="state">STATE :</label></td>
+                <td>
+                    <input type="text" id="state" name="state" maxlength="30">
+                    <span class="hint">(max 30 characters a-z and A-Z)</span>
+                </td>
+            </tr>
+
+            <!-- Country: value="Pakistan" fills the box before typing -->
+            <tr>
+                <td class="label"><label for="country">COUNTRY :</label></td>
+                <td><input type="text" id="country" name="country" value="Pakistan"></td>
+            </tr>
+
+            <!-- Hobbies: checkboxes. More than one can be selected. -->
+            <tr>
+                <td class="label">HOBBIES :</td>
+                <td>
+                    <label class="choice"><input type="checkbox" name="hobbies" value="drawing"> Coding</label>
+                    <label class="choice"><input type="checkbox" name="hobbies" value="singing"> Singing</label>
+                    <label class="choice"><input type="checkbox" name="hobbies" value="dancing"> Gaming</label>
+                    <label class="choice"><input type="checkbox" name="hobbies" value="sketching"> Reading</label>
+                    <br>
+                    <label class="choice"><input type="checkbox" name="hobbies" value="others"> Others</label>
+                    <input type="text" name="other-hobby" size="18">
+                </td>
+            </tr>
+
+            <!-- Qualification: a small table inside the main table -->
+            <tr>
+                <td class="label">QUALIFICATION :</td>
+                <td>
+                    <table class="qualification">
+                        <!-- Header row -->
+                        <tr>
+                            <th width="8%">Sl.No.</th>
+                            <th width="18%">Examination</th>
+                            <th width="25%">Board</th>
+                            <th width="24%">Percentage</th>
+                            <th width="25%">Passing Year</th>
+                        </tr>
+                        <!-- One row for each examination -->
+                        <tr>
+                            <td>1</td>
+                            <td>Class X</td>
+                            <td><input type="text" name="board-x" maxlength="10"></td>
+                            <td><input type="text" name="percentage-x"></td>
+                            <td><input type="text" name="year-x"></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Class XII</td>
+                            <td><input type="text" name="board-xii" maxlength="10"></td>
+                            <td><input type="text" name="percentage-xii"></td>
+                            <td><input type="text" name="year-xii"></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Graduation</td>
+                            <td><input type="text" name="board-graduation" maxlength="10"></td>
+                            <td><input type="text" name="percentage-graduation"></td>
+                            <td><input type="text" name="year-graduation"></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Masters</td>
+                            <td><input type="text" name="board-masters" maxlength="10"></td>
+                            <td><input type="text" name="percentage-masters"></td>
+                            <td><input type="text" name="year-masters"></td>
+                        </tr>
+                        <!-- Hint row under the table -->
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td>(10 char max)</td>
+                            <td>(upto 2 decimal)</td>
+                            <td></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <!-- Degrees Applied For: radio buttons, only one course -->
+            <tr>
+                <td class="label">DEGREES APPLIED FOR:</td>
+                <td>
+                    <label class="choice"><input type="radio" name="course" value="bsse"> BSSE</label>
+                    <label class="choice"><input type="radio" name="course" value="bscs"> BSCS</label>
+                    <label class="choice"><input type="radio" name="course" value="bsit"> BSIT</label>
+                    <label class="choice"><input type="radio" name="course" value="bsai"> BSAI</label>
+                </td>
+            </tr>
+
+        </table>
+
+        <!-- Submit button sends the form. Reset button clears the form. -->
+        <div class="buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+
+    </form>
+
+</body>
+
+</html>
